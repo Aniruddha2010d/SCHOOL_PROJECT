@@ -17,9 +17,16 @@ If you already know Git, you can also clone the repository. That is optional.
 
 You need a C compiler to turn a `.c` source file into a program. GCC is one common option. The instructions below assume GCC is installed and that you have opened a terminal in the folder containing the source files.
 
-- **Windows:** Install a GCC toolchain such as [MSYS2](https://www.msys2.org/) and use its terminal. You can also use an editor such as Code::Blocks that includes a compiler.
+- **Windows:** Install a GCC toolchain such as [MSYS2](https://www.msys2.org/) and use its terminal.
 - **macOS:** Open Terminal and run `xcode-select --install` to install Apple's command-line developer tools. They provide a C compiler.
-- **Linux:** Install GCC using your distribution's software manager. For Ubuntu or Debian, run `sudo apt install build-essential` in a terminal.
+- **Linux:** Open a terminal and use the command for your distribution:
+   - Ubuntu or Debian: `sudo apt install build-essential`
+   - Fedora: `sudo dnf install gcc`
+   - openSUSE: `sudo zypper install gcc`
+   - Arch Linux: `sudo pacman -S gcc`
+   - Alpine: `sudo apk add build-base`
+
+For editing, we recommend [Visual Studio Code](https://code.visualstudio.com/). It is an editor, so install a compiler separately using the instructions above. Code::Blocks is also an option if you prefer it.
 
 ## Compile and run your first program
 
