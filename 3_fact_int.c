@@ -1,0 +1,18 @@
+// Write a program to find factors of a given number.
+#include <stdio.h>
+int main() {
+    int num, i;
+    printf("Enter the number: ");
+    scanf("%d", &num);
+    printf("Factors of %d are: ", num);
+    for(i = 1; i <= num; ++i) {
+        if(num % i == 0) {
+            printf("%d ", i);
+        }
+    }
+    printf("\n");
+    return 0;
+}
+// Output:
+// Enter the number: 12
+// Factors of 12 are: 1 2 3 4 6 12
